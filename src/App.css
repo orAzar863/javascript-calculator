@@ -1,0 +1,68 @@
+body {
+	background: #f3f3f3;
+	font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.calculator {
+	background: #222;
+	border-radius: 16px;
+	box-shadow: 0 4px 24px rgba(0,0,0,0.2);
+	width: 340px;
+	margin: 60px auto;
+	padding: 24px 18px 18px 18px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.display {
+	background: #111;
+	color: #fff;
+	font-size: 2.2rem;
+	border-radius: 8px;
+	padding: 18px 12px;
+	width: 100%;
+	text-align: right;
+	margin-bottom: 18px;
+	box-sizing: border-box;
+	letter-spacing: 1px;
+}
+
+.buttons {
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	gap: 12px;
+	width: 100%;
+}
+
+.buttons button {
+	background: #333;
+	color: #fff;
+	font-size: 1.3rem;
+	border: none;
+	border-radius: 8px;
+	padding: 18px 0;
+	cursor: pointer;
+	transition: background 0.2s;
+	box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.buttons button:hover {
+	background: #444;
+}
+
+#equals {
+	background: #ff9500;
+	color: #fff;
+	grid-column: span 2;
+}
+
+#clear {
+	background: #d32f2f;
+	color: #fff;
+}
+
+#add, #subtract, #multiply, #divide {
+	background: #1976d2;
+	color: #fff;
+}
